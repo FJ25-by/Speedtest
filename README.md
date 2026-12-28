@@ -49,7 +49,7 @@ Klik tombol **Settings** di pojok kanan atas untuk menyesuaikan pengujian sesuai
 
 ## 🚀 Cara Menggunakan
 
-1. **Unduh** atau simpan file `speedtest-fix-v2.html` ke perangkat Anda.
+1. **Unduh** atau simpan file `index.html` ke perangkat Anda.
 2. **Buka** file tersebut langsung menggunakan browser modern (Chrome, Edge, Firefox, Safari).
 3. *(Opsional)* Klik **Settings** untuk menyesuaikan koneksi paralel, durasi, atau mengaktifkan **Measure loaded latency during upload**.
 4. Tekan tombol **GO** dan tunggu hingga proses Ping, Download, dan Upload selesai.
@@ -71,7 +71,6 @@ Klik tombol **Settings** di pojok kanan atas untuk menyesuaikan pengujian sesuai
 
 ## ⚠️ Catatan & Privasi
 
-- Satu kali pengujian dapat menggunakan **kuota data yang cukup besar**, terutama pada koneksi berkecepatan tinggi.
 - Untuk menampilkan informasi Provider, Lokasi, dan IP, alamat IP Anda akan dikirim ke layanan pihak ketiga **`ipwho.is`** dan **`api.ipify.org`**.
 - Seluruh riwayat dan konfigurasi tersimpan **lokal di browser** Anda dan dapat dihapus kapan saja melalui tombol **Hapus riwayat** atau dengan menonaktifkan **Save config for this device**.
 
